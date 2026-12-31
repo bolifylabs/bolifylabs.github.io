@@ -441,8 +441,7 @@ function render(){if(view!==_lv){if(!_sk&&_lv)hist.push(_lv);if(hist.length>30)h
 if(view==="home"){var pc=pathCur(),pp=pathPct();if(selLv===null||selLv===undefined)selLv=pc[0];
 h=shellHead()+
 '<section class="today2"><div class="row"><div style="flex:1;min-width:0"><div class="kicker">📚 '+t("today")+' · '+t("min3")+'</div><h2>'+esc(PATH[pc[0]].n[L])+'<br>'+t("lesn")+' '+(pc[1]+1)+'</h2><div class="sub">'+t("keepGoing")+'</div></div>'+mascot(92)+'</div>'+
-'<div class="pbar"><i style="width:'+pp+'%"></i></div>'+
-'<button class="btn" data-a="today">▶ '+t("go")+'</button></section>'+
+'<button class="btn" style="margin-top:12px" data-a="today">▶ '+t("go")+'</button></section>'+
 '<div class="secrow"><span class="sectitle">'+t("chooseLevel")+'</span><span class="secsub">'+doneCount()+'/20 · '+pp+'%</span></div>'+
 '<div class="levelstrip">'+PATH.map(function(P,li){var dn=0;for(var j=0;j<4;j++)if(pathDone(li+"-"+j))dn++;return '<button class="lvbtn'+(li===selLv?' on':'')+'" data-a="sellv" data-v="'+li+'">'+(li+1)+'<small>'+(dn===4?'✓✓✓✓':dn+'/4')+'</small></button>'}).join("")+'</div>'+
 '<div class="secrow"><span class="sectitle">🛤️ '+esc(PATH[selLv].n[L])+'</span><span class="secsub">'+t("path")+'</span></div>'+
